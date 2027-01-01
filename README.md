@@ -1,12 +1,12 @@
 # SQL-Data-Warehouse-Projects
 
-....................................................................................................................................................................
+---
 
 RADHE RADHE Welccome to the **Data Warehouse and analytics project** Repository ! 🚀
 This project focuses on building a modern Data Warehouse using SQL Server and performing data analytics to generate meaningful business insights.
 he project covers the complete data pipeline, from collecting raw data to cleaning, transforming, and organizing it for analysis.
 
-....................................................................................................................................................................
+---
 
 Project Objectives 🚀
 
@@ -51,7 +51,7 @@ Use SQL and Power BI to analyse:
 
 The main goal is to convert raw business data into meaningful insights that support better business decision-making.
 
-..............
+---
 
 ### License 🪪
 
